@@ -11,5 +11,3 @@ Noldu: A post-purchase assistant that reads order emails from Gmail and turns th
 Tools I use most: Python · TypeScript/JavaScript · SQL · FastAPI · NestJS · React · Next.js · Flutter · PostgreSQL · Git
 
 The code for these projects is private (two of them are commercial products). Each repo above explains how the project works, the decisions behind it and the results. I'm happy to walk through the code on request.
-
-📫 LinkedIn
